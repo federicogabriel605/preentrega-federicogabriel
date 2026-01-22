@@ -1,0 +1,159 @@
+body{
+    
+    background-color: rgb(248, 247, 247);
+
+}
+
+/* header */
+
+.header-logo{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 0;
+    margin-bottom: 20px;
+}
+.header-logo img {
+    width: 320px;
+    height: auto;
+}
+
+.fondo-nav {
+
+    background-color: rgb(46, 0, 0);
+}
+.navbar-nav .nav-link{
+    margin: 20px;
+    
+}
+ul li{
+
+    display: flex;
+    gap: 30px;
+    padding: 5%;
+    border-radius: 5px;
+}
+
+header img { 
+     
+    width: 500px;
+    display: block;
+    margin: 0 auto;
+    
+}
+.card {
+    max-width: 100%;
+    height: auto;
+
+}
+h1 { 
+    background-color: rgb(46, 0, 0);
+
+
+    font-size: 60px;
+    text-align: center;
+
+}
+
+
+header nav ul li a{
+    color: rgb(209, 207, 207);
+    background-color: rgb(46, 0, 0);
+    text-decoration: none;
+    
+} 
+
+
+
+
+.imgen_card{
+    width: 1000px;
+    display: block;
+    margin: 0 auto;
+}
+
+
+.redes{
+    text-align: center;
+}
+
+/* main*/
+/* sobre-nosotros*/
+
+.sobre-nosotros{
+     
+    text-align: center;
+}
+.main-productos {
+
+    display: grid;
+    grid-template-columns: 20vw 1fr;
+    padding: 2;
+    
+}
+/* productos-imagenes*/
+
+.productos-grid{
+
+    display: grid;
+    grid-template-columns: repeat(3. 1fr);
+    gap: 30px;
+    padding: 20px;
+    margin: 0;
+    max-width: 1200px;
+}
+/*Imagenes-productos*/
+
+.card-productos{
+
+    display: grid;
+    grid-template-columns: 3. 1fr; 
+
+
+
+
+}
+.columna{
+   
+    background-color:rgb(46, 0, 0); ;
+    padding: 20; 
+    margin: 20px;
+    color: azure;
+    box-sizing: border-box;
+    
+}
+.columna h2{
+
+    text-align: center;
+    margin-bottom: 20px;
+
+
+}
+
+
+.card{
+
+background: white;
+padding: 10px;
+margin-bottom: 15px;
+border-radius: 6px;
+
+}
+
+.imgen_card{
+
+    flex: content;
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+
+
+
+
+
+
+
+/*footer*/
